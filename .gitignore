@@ -1,0 +1,8 @@
+# IDE
+.idea/
+.vscode/
+
+# Uploads & Test Data
+uploads/
+foodiesapi/uploads/
+foodiesapi/test_image.png

@@ -1,0 +1,169 @@
+.my-orders-container {
+    padding: 3rem 0;
+    min-height: 70vh;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.orders-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.user-order-card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    border: 1px solid #f0f0f0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.user-order-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.user-order-header {
+    background: #fafafa;
+    padding: 1.25rem;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-order-header h5 {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.user-order-body {
+    padding: 1.25rem;
+    flex-grow: 1;
+}
+
+.order-items-list {
+    margin-bottom: 1.5rem;
+    background: #fdfdfd;
+    border: 1px solid #f4f4f4;
+    border-radius: 8px;
+    padding: 0.75rem;
+}
+
+.user-order-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+    color: #444;
+}
+
+.user-order-item:last-child {
+    margin-bottom: 0;
+}
+
+.user-order-item-qty {
+    font-weight: 700;
+    color: #ff4c24; /* Tomato primary color for foodies */
+    background: #fff0ed;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    margin-right: 0.5rem;
+}
+
+.user-order-address {
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    color: #666;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.user-order-address i {
+    color: #ff4c24;
+    margin-top: 0.2rem;
+}
+
+.user-order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    border-top: 1px dashed #e0e0e0;
+}
+
+.user-order-total-label {
+    font-weight: 600;
+    color: #555;
+    font-size: 1.05rem;
+}
+
+.user-order-total-amount {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #333;
+}
+
+.user-order-footer {
+    padding: 1rem 1.25rem;
+    background: #fff;
+    border-top: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.status-text {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.status-preparing { color: #d39e00; }
+.status-preparing .status-dot { background-color: #ffc107; }
+
+.status-delivery { color: #087f9c; }
+.status-delivery .status-dot { background-color: #0dcaf0; }
+
+.status-delivered { color: #146c43; }
+.status-delivered .status-dot { background-color: #198754; }
+
+.track-btn {
+    background: #fff;
+    color: #ff4c24;
+    border: 1px solid #ff4c24;
+    border-radius: 6px;
+    padding: 0.4rem 1rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+}
+
+.track-btn:hover {
+    background: #ff4c24;
+    color: #fff;
+}

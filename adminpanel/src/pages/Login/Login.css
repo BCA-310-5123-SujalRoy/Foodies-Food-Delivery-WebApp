@@ -1,0 +1,10 @@
+.login-container {
+    background-color: #f8f9fa;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    border: none;
+}
